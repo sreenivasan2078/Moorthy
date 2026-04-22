@@ -24,6 +24,3 @@ pool.getConnection()
   });
 
 module.exports = pool;
-
-Sreeni$25
-Sreeni$25
